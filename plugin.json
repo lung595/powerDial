@@ -1,0 +1,16 @@
+{
+    "$schema": "https://github.com/duxlabs-dev/dux-shell/raw/refs/heads/master/quickshell/PLUGINS/plugin-schema.json",
+    "id": "powerDial",
+    "name": "Power Dial",
+    "description": "A full-screen power menu: a dial in the corner and the clock over the blurred desktop, with the shell's own hold to confirm.",
+    "version": "0.1.0",
+    "author": "lung595",
+    "license": "MIT",
+    "icon": "power_settings_new",
+    "type": "daemon",
+    "capabilities": ["daemon"],
+    "component": "./PowerDial.qml",
+    "settings": "./PowerDialSettings.qml",
+    "requires_dms": ">=2.2.0",
+    "permissions": ["settings_read", "settings_write", "process"]
+}
